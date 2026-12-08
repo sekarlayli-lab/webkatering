@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rekap penjualan – Dapur Selera Katering</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="rekap">
+<header><div class="bar"><a class="logo" href="index.html">Dapur Selera Katering layly</a><nav aria-label="Menu utama"><a href="index.html">Beranda</a><a href="paket.html">Paket</a><a href="pesan.html" >Buat pesanan</a><a href="pesanan.html">Daftar pesanan</a><a href="rekap.html" class="on">Rekap penjualan</a></nav></div></header>
+<main><h2>Rekap penjualan</h2><p class="muted">Hanya pesanan berstatus <b>Selesai</b> yang dihitung sebagai penjualan.</p>
+<div class="tools"><select id="bulan" aria-label="Periode (bulan kirim)"><option value="semua">Semua periode</option></select><button class="btn" id="cetak" type="button">Cetak rekap</button></div>
+<div class="stats"><div class="stat"><span>Pesanan selesai</span><b id="k-order">0</b></div><div class="stat"><span>Porsi terjual</span><b id="k-porsi">0</b></div><div class="stat"><span>Total penjualan</span><b id="k-omzet">Rp0</b></div><div class="stat"><span>Rata-rata per pesanan</span><b id="k-rata">Rp0</b></div></div>
+<p id="kosong" class="muted" style="display:none">Belum ada penjualan. Ubah status pesanan menjadi <b>Selesai</b> di <a href="pesanan.html">daftar pesanan</a>.</p>
+<div class="tabel"><h2>Per paket</h2><div class="scroll"><table><thead><tr><th>Paket</th><th>Pesanan</th><th>Porsi</th><th>Penjualan</th></tr></thead><tbody id="tb-paket"></tbody></table></div>
+<h2>Riwayat penjualan</h2><div class="scroll"><table><thead><tr><th>No.</th><th>Tgl kirim</th><th>Pelanggan</th><th>Paket</th><th>Total</th></tr></thead><tbody id="tb-riwayat"></tbody></table></div></div></main>
+<div class="toast" id="toast" role="status"></div><footer><p>© 2026 Dapur Selera Katering – proyek individu layly</p></footer><script src="jquery.min.js"></script><script src="app.js"></script></body></html>

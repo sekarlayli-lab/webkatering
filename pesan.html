@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buat pesanan – Dapur Selera Katering</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="pesan">
+<header><div class="bar"><a class="logo" href="index.html">Dapur Selera Katering layly</a><nav aria-label="Menu utama"><a href="index.html">Beranda</a><a href="paket.html">Paket</a><a href="pesan.html" class="on">Buat pesanan</a><a href="pesanan.html" >Daftar pesanan</a><a href="rekap.html">Rekap penjualan</a></nav></div></header>
+<main class="layout"><section aria-labelledby="fj"><h2 id="fj">Detail pesanan</h2>
+<form id="form" novalidate>
+<div class="field"><label for="paket">Paket makanan</label><select id="paket"><option value="">Pilih paket…</option></select><div class="msg"></div></div>
+<div class="field"><label for="porsi">Jumlah porsi</label><input id="porsi" type="number" min="1" inputmode="numeric"><div class="msg"></div></div>
+<div class="cols"><div class="field"><label for="tanggal">Tanggal kirim</label><input id="tanggal" type="date"><div class="msg"></div></div>
+<div class="field"><label for="jam">Jam kirim</label><select id="jam"><option value="">Pilih…</option></select><div class="msg"></div></div></div>
+<div class="field"><label for="zona">Lokasi pengiriman</label><select id="zona"><option value="">Pilih…</option></select><div class="msg"></div></div>
+<h2>Data pemesan</h2>
+<div class="cols"><div class="field"><label for="nama">Nama</label><input id="nama" autocomplete="name"><div class="msg"></div></div>
+<div class="field"><label for="hp">Nomor HP</label><input id="hp" type="tel" placeholder="08123456789"><div class="msg"></div></div></div>
+<div class="field"><label for="alamat">Alamat pengiriman</label><textarea id="alamat" rows="3"></textarea><div class="msg"></div></div>
+<div class="field"><label for="catatan">Catatan (opsional)</label><input id="catatan" placeholder="Contoh: tanpa pedas"><div class="msg"></div></div>
+<button class="btn alt" type="submit">Kirim pesanan</button></form></section>
+<aside class="panel" aria-labelledby="rj"><h2 id="rj">Rincian biaya</h2><img id="r-img" alt="Paket terpilih" style="display:none;width:100%;border-radius:8px;margin-bottom:.6rem">
+<p class="row"><span>Paket</span><b id="r-paket">-</b></p><p class="row"><span>Subtotal</span><span id="r-sub">Rp0</span></p><p class="row"><span>Diskon porsi</span><span id="r-dis">−Rp0</span></p><p class="row"><span>Ongkir</span><span id="r-ong">Rp0</span></p><p class="row total"><span>Total</span><span id="r-total">Rp0</span></p><p class="muted" id="r-info"></p></aside></main>
+<div class="toast" id="toast" role="status"></div><footer><p>© 2026 Dapur Selera Katering – proyek individu layly</p></footer><script src="jquery.min.js"></script><script src="app.js"></script></body></html>
